@@ -4,6 +4,122 @@
   box-sizing: border-box;
 }
 header {
-  background-color: #181819;
+  background-color: #181818;
   display: flex;
+  height: 12vh;
+  justify-content: space-between;
+  padding: 0 50px;
+  position: fixed;
+  width: 100%;
+  z-index: 9;
+}
+nav {
+  /* background-color: brown; */
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+.header-left {
+  display: flex;
+  justify-content: space-between;
+  /* align-items: center; */
+  /* width: 100%; */
+}
+#logo {
+  width: 170px;
+  padding-top: 18px;
+  text-decoration: none;
+  border: none;
+}
+.header-left a {
+  color: white;
+  text-decoration: none;
+  padding-top: 24px;
+  font-size: 15px;
+  margin: 0 40px 0 0;
+}
+.header-left p {
+  color: white;
+  padding-top: 24px;
+  font-size: 15px;
+  margin: 0 40px 0 0;
+}
+.header-right {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 8px;
+  align-items: center;
+  gap: 8px;
+}
+.header-right a {
+  color: white;
+  text-decoration: none;
+  padding: 5px;
+  align-items: center;
+  border: 1px solid white;
+}
+nav a:hover {
+  color: #fcfbf8cc;
+}
+nav p:hover {
+  color: #fcfbf8cc;
+}
+#bt1 {
+  padding: 8px 20px;
+  height: 36px;
+  border-radius: 5px;
+  background-color: #fcfbf833;
+}
+#bt2 {
+  width: 130px;
+  height: 36px;
+  padding-left: 36px;
+  padding: 10px 0 0 26px;
+  border-radius: 5px;
+  background-color: #fcfbf8;
+  color: black;
+}
+main {
+  background-color: #1c1c1c;
+  position: relative;
+  height: 100vh;
+  z-index: 8;
+  overflow: hidden;
+}
+main img {
+  position: absolute;
+  z-index: -999;
+  width: 100%;
+  top: 0;
+  scale: 2;
+}
+.main-content {
+  background-color: #1c1c1c2c;
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  top: 40%;
+  left: 35%;
+  gap: 10px;
+  width: 30%;
+  padding: 2px;
+
+  border-radius: 20px;
+}
+.main-content span {
+  color: white;
+  margin: 10px 2px 10px 2px;
+}
+.main-content .new-icon {
+  color: #fcfbf8;
+  background-color: rgb(59 130 246);
+  border-radius: 999px;
+  padding: 10px;
+}
+.main-content-text {
+  color: white;
+  position: absolute;
+  top: 50%;
+  left: 40%;
 }
